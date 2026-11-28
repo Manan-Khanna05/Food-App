@@ -108,3 +108,4 @@ backend/uploads/*
 # Backup files
 *.bak
 *.backup
+.aider*
